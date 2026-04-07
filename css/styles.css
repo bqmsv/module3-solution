@@ -1,0 +1,33 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.navbar-brand span {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #555;
+}
+
+#nav-list {
+  background-color: #f8f8f8; /* Отличающийся фон для выпадающего меню */
+  margin: 0;
+}
+
+#nav-list li {
+  text-align: center;
+  border-bottom: 1px solid #e7e7e7;
+}
+
+#main-content {
+  background-color: #999; /* Серый фон для выделения секции */
+  padding: 15px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  color: white;
+  min-height: 1000px; /* Высота для появления скролла */
+}
+
+h3 {
+  margin-top: 0;
+  font-weight: bold;
+}
